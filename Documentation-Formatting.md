@@ -1,3 +1,5 @@
+## Callouts
+
 Callouts point out helpful information to readers. There are 3 types:
 
 - Info (`fa-info-circle`): additional information that may be helpful to the user, but is tangential to the body text.
