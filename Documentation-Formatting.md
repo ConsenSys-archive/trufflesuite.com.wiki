@@ -14,4 +14,4 @@ Callouts point out helpful information to readers. There are 3 types:
 
   Example: [Truffle - Choosing an Ethereum Client](https://www.trufflesuite.com/docs/truffle/reference/choosing-an-ethereum-client)
 
-**Reminder**: Until we use an extensible markdown format, we'll need to deal with HTML in callouts. Because of this, you'll have to use tags like `<code>` instead of backticks, and `<a>` tags instead of markdown link formatting.
+**Reminder**: Until we use an extensible markdown format, we'll need to use HTML in callouts. Because of this, you'll have to use tags like `<code>` instead of backticks, and `<a>` tags instead of markdown link formatting.
