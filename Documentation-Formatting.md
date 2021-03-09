@@ -1,4 +1,4 @@
-## Callouts
+# Callouts
 
 Callouts point out helpful information to readers. There are 3 types:
 
